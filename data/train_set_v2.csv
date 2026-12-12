@@ -1,0 +1,211 @@
+id,incident,category
+1,"A defender lunges toward the ball, misses it and clips the winger's ankle, sending him to the ground.",foul
+2,A midfielder plants both hands against an opponent's back and pushes him away while they contest an aerial ball.,foul
+3,An attacker charges into the goalkeeper's body while the goalkeeper is holding the ball securely against his chest.,foul
+4,A full-back stretches a leg across a forward's path and trips him without making contact with the ball.,foul
+5,A centre-back wraps both arms around an opponent's waist and prevents him from moving toward a cross.,foul
+6,A midfielder drives his elbow into an opponent's chest while both players jump for a high ball.,foul
+7,A winger steps heavily onto an opponent's foot after the ball has already been played away.,foul
+8,A defender slides across an attacker's path and sweeps his legs away without touching the ball.,foul
+9,A striker shoves his marker from behind to create space before attempting to reach a cross.,foul
+10,A midfielder hooks an opponent's leg with his boot as the opponent moves past him with the ball.,foul
+11,A player strikes an opponent in the chest with an open palm while they compete for possession.,foul
+12,A defender leans his shoulder into an opponent from behind and knocks him over while the ball is several metres away.,foul
+13,"An attacker charges into a defender at speed, making heavy body contact while the ball is out of reach.",foul
+14,A defender uses his hip to knock an opponent off balance as the opponent shields the ball.,foul
+15,A winger extends his forearm and forcefully pushes a full-back away before delivering a cross.,foul
+16,A midfielder kicks an opponent's shin while trying to recover possession after losing the ball.,foul
+17,A centre-forward grips an opponent's wrist and twists his arm to prevent him from turning.,foul
+18,The goalkeeper rushes out of his area and collides with an attacker before making any contact with the ball.,foul
+19,A defender raises his boot dangerously high and strikes an opponent in the upper body while both players challenge for the ball.,foul
+20,A defender uses his body to knock an opponent down while the ball is nowhere near either player.,foul
+21,An attacker deliberately sticks out his leg and trips an opponent who is running past him.,foul
+22,A right-back pushes an opponent firmly between the shoulders as both players sprint toward the ball.,foul
+23,A midfielder catches an opponent's ankle with his trailing leg while the opponent is controlling the ball.,foul
+24,A player jumps into an opponent from behind with his shoulder and sends him crashing to the ground.,foul
+25,A defender grabs an opponent around the torso and prevents him from turning toward the goal.,foul
+26,A defender deliberately swings his forearm across a low cross and knocks the ball away.,handball
+27,A midfielder deliberately catches a bouncing ball with his palm to stop it reaching an opponent.,handball
+28,An attacker uses his hand to bring the ball under control before passing it to a teammate.,handball
+29,"A defender stretches his arm sideways to make his body wider, and the ball strikes his elbow.",handball
+30,A player deliberately punches the ball forward while attempting to keep possession near the touchline.,handball
+31,A striker deliberately directs the ball into the net with his upper arm.,handball
+32,A defender deliberately raises his hand above his head to stop a lofted pass in midfield.,handball
+33,"A defender jumps with both arms extended above his shoulders, and a cross strikes one of them.",handball
+34,A player uses his palm to stop a rolling ball and then passes it to a teammate.,handball
+35,An attacker extends his arm and taps the ball past a defender before continuing his run.,handball
+36,A defender sweeps his arm across the path of a low pass and prevents the ball from reaching an opponent.,handball
+37,A midfielder deliberately flicks the ball upward with his fingers before kicking it forward.,handball
+38,A player punches the ball away from an opponent who is about to receive it.,handball
+39,"A defender jumps to challenge for a header with his arms spread wide, and the ball strikes his upper arm.",handball
+40,An attacker deliberately pushes the ball forward with his forearm to create room for a shot.,handball
+41,A defender raises his arm away from his body and blocks a cross that is travelling toward the goal area.,handball
+42,A player slaps a rolling ball away from an opponent who is about to collect it.,handball
+43,An attacker deliberately places his palm against the ball while lying on the ground and keeps it from moving.,handball
+44,A defender moves his arm directly toward a pass and knocks the ball away with his wrist.,handball
+45,A player deliberately catches a dropping ball in midfield and holds it against his chest.,handball
+46,A midfielder reaches out with an extended hand and redirects a teammate's pass toward goal.,handball
+47,"A defender stretches his arm across the path of a shot, and the ball strikes his forearm.",handball
+48,An attacker deliberately bats a high ball down with his hand before controlling it with his feet.,handball
+49,A player swings his arm toward a cross and deflects the ball away from an opponent waiting at the far post.,handball
+50,"A defender raises both arms above his head while blocking a cross, and the ball strikes his hand.",handball
+51,"A forward stands in the opponents' half, nearer to the goal line than both the ball and the second-last opponent when a teammate plays a through pass, then collects it.",offside
+52,"A winger is beyond the second-last opponent and ahead of the ball when a teammate passes, then receives the ball near the byline.",offside
+53,"A striker waits close to the goal line while his teammate shoots, and his position directly blocks the goalkeeper's view of the shot.",offside
+54,An attacker is beyond the second-last opponent when a teammate passes and then challenges a defender for the ball.,offside
+55,"On the left wing, an attacker is two steps beyond the last outfield defender when a midfielder releases a long ball, and he controls it on his chest.",offside
+56,A striker is in the opponents' half and ahead of the ball and second-last opponent when his teammate shoots; he collects the goalkeeper's save and scores.,offside
+57,"During a set piece, a forward is already beyond the defensive line when the ball is played, and he flicks it on with his head.",offside
+58,"A winger moves beyond the second-last opponent before a teammate sends a pass across the pitch, then controls the ball.",offside
+59,An attacker in an advanced position attempts to play a teammate's pass and forces a nearby defender to change direction to challenge him.,offside
+60,"A forward is beyond the second-last opponent when his teammate takes a shot, and he taps in the rebound after it comes off the post.",offside
+61,"A striker stands nearer to the goal line than the ball and second-last opponent when a teammate passes, then runs onto the ball and shoots.",offside
+62,An attacker in an advanced position attempts to head a teammate's cross and makes contact with the ball.,offside
+63,"A forward stands beyond the second-last opponent when a teammate shoots, then blocks the goalkeeper's line of vision as the ball travels toward goal.",offside
+64,"A winger is ahead of the ball and second-last opponent when a teammate passes, then reaches the ball before the covering defender.",offside
+65,"A striker is in an advanced position when a teammate's shot is saved by the goalkeeper, and he collects the rebound.",offside
+66,"A forward is beyond the second-last opponent when a teammate sends a pass toward him, and he stretches out a leg to play it.",offside
+67,"An attacker stands close to the goal line, beyond the second-last opponent, and challenges a defender attempting to clear a teammate's cross.",offside
+68,"A striker is nearer to the opponents' goal line than both the ball and second-last opponent when a teammate shoots, then plays the rebound after it deflects off a defender's attempted save.",offside
+69,"A winger is in an advanced position when a teammate crosses the ball, then tries to reach it and competes with a defender for the header.",offside
+70,"A forward stands beyond the second-last opponent when a teammate plays a pass, then controls the ball after it rebounds from the goalpost.",offside
+71,An attacker in an advanced position moves toward a teammate's pass and prevents a defender from reaching the ball by challenging him.,offside
+72,"A striker is closer to the goal line than the ball and second-last opponent when a teammate plays the ball, then receives it and shoots.",offside
+73,"A forward stands in front of the goalkeeper in an advanced position and makes a clear movement toward a shot, distracting the goalkeeper.",offside
+74,"A winger is ahead of the second-last opponent and the ball when his teammate passes, then touches the ball near the corner of the goal area.",offside
+75,"A striker is beyond the second-last opponent when his teammate shoots, and he plays the ball after it rebounds from the goalkeeper's gloves.",offside
+76,"An attacker throws himself to the ground as a defender approaches, although the defender makes no contact with him.",simulation
+77,A winger crumples dramatically before the defender reaches him and immediately looks toward the referee.,simulation
+78,A midfielder clutches his face and rolls across the grass even though nobody has touched his head.,simulation
+79,A forward falls inside the 18-yard box while the nearby defender remains several steps away from him.,simulation
+80,An attacker throws his head backward after a defender passes close by without making contact.,simulation
+81,A player grabs his ankle and rolls on the ground while his opponent runs past without touching him.,simulation
+82,A striker screams and collapses as a defender stands nearby with his arms held close to his body.,simulation
+83,"A winger stumbles in open space, then deliberately falls and gestures toward the referee.",simulation
+84,"An attacker pretends to have been struck in the face, although the opponent's arm never comes near him.",simulation
+85,A forward drops to the ground before an approaching defender can reach him and immediately raises both arms.,simulation
+86,A midfielder falls theatrically after an opponent steps aside and makes no physical contact.,simulation
+87,A player clutches his head and rolls over while the ball passes several metres away and nobody touches him.,simulation
+88,A striker collapses as the goalkeeper stays on his line without making any contact with him.,simulation
+89,"A winger falls after running into open space, then turns toward the referee and gestures that he was pushed.",simulation
+90,A midfielder throws himself forward as an opponent approaches but pulls away before their bodies meet.,simulation
+91,An attacker holds his face and falls to the turf after a defender walks past him without making contact.,simulation
+92,A forward stops running and drops to his knees while the defender remains a metre away with no contact between them.,simulation
+93,"A winger goes to ground as soon as a defender moves toward him, although the defender changes direction to avoid him.",simulation
+94,A player rolls across the ground and clutches his leg after an opponent wins the ball cleanly without touching him.,simulation
+95,An attacker throws his arms into the air and collapses while the goalkeeper remains several steps away.,simulation
+96,"A striker falls after a very light brush against his sleeve, then rolls repeatedly while looking toward the referee.",simulation
+97,A midfielder reacts as though he has been struck in the face when the opponent's arm stays well away from him.,simulation
+98,A forward suddenly drops inside the goal area after the defender withdraws from the challenge without touching him.,simulation
+99,A winger falls backward while his marker stands still and makes no physical contact with him.,simulation
+100,"An attacker throws himself to the ground after a defender wins the ball cleanly, then gestures repeatedly toward the referee.",simulation
+101,The goalkeeper keeps the ball secured between both hands for nine seconds after making a save.,goalkeeper_offence
+102,"After catching a high ball, the goalkeeper remains kneeling with both hands on it for ten seconds before releasing it.",goalkeeper_offence
+103,The goalkeeper walks slowly across the six-yard area while holding the ball for more than eight seconds.,goalkeeper_offence
+104,The goalkeeper lies on the ground with the ball trapped between his hands for nine seconds before getting up.,goalkeeper_offence
+105,The goalkeeper holds the ball above his head for eleven seconds while waiting for teammates to move forward.,goalkeeper_offence
+106,"The goalkeeper rolls the ball out of his hands, then catches it again before any other player touches it.",goalkeeper_offence
+107,The goalkeeper releases the ball onto the grass and gathers it with both hands again while it is still untouched by another player.,goalkeeper_offence
+108,"The goalkeeper throws the ball toward a teammate, runs after it and catches it again before the teammate can reach it.",goalkeeper_offence
+109,"The goalkeeper drops the ball, kicks it forward and then picks it up with his hands before anyone else touches it.",goalkeeper_offence
+110,"After taking a goal kick, the goalkeeper catches the ball when it rebounds off the post before another player can touch it.",goalkeeper_offence
+111,"The goalkeeper takes a restart from the ground, lets the ball roll several metres and then picks it up before another player touches it.",goalkeeper_offence
+112,The goalkeeper rolls the ball away from his body and uses both hands to stop it again before a teammate reaches it.,goalkeeper_offence
+113,"The goalkeeper pushes the ball forward with his foot after releasing it, then scoops it up with his hands before another player touches it.",goalkeeper_offence
+114,"The goalkeeper rolls the ball out toward the edge of the goal area, changes direction and gathers it again before anyone else makes contact.",goalkeeper_offence
+115,"The goalkeeper releases the ball onto the ground, runs after it and catches it with both hands before an opponent can touch it.",goalkeeper_offence
+116,The goalkeeper runs beyond the 18-yard line while still holding the ball in both hands.,goalkeeper_offence
+117,The goalkeeper reaches beyond the 18-yard boundary and stops a rolling ball with his palm while standing outside the area.,goalkeeper_offence
+118,The goalkeeper uses both hands to block a shot while standing clearly outside the 18-yard box.,goalkeeper_offence
+119,The goalkeeper catches a dropping ball with his hands while both feet are beyond the 18-yard line.,goalkeeper_offence
+120,The goalkeeper bends down outside the 18-yard box and scoops up a slowly rolling pass with both hands.,goalkeeper_offence
+121,"A defender deliberately flicks the ball upward with his foot and then heads it back to the goalkeeper, who catches it.",goalkeeper_offence
+122,"A teammate deliberately lifts the ball with his foot before nodding it toward the goalkeeper, who gathers it with both hands.",goalkeeper_offence
+123,"The goalkeeper catches the ball, places it on the ground, then picks it up again with his hands without any other player touching it.",goalkeeper_offence
+124,The goalkeeper bounces the ball on the ground in his hands for twelve seconds while his teammates slowly reorganise.,goalkeeper_offence
+125,The goalkeeper steps outside his 18-yard box and catches a dropping ball near the arc.,goalkeeper_offence
+126,"A defender wins the ball with a clean toe-poke and makes no contact with the attacker, who continues running past him.",no_offence
+127,"Two players run shoulder to shoulder toward a loose ball, with both keeping their arms close to their bodies and neither using excessive force.",no_offence
+128,"A ricochet off a teammate's thigh strikes a defender's hand, which was hanging naturally by his side.",no_offence
+129,"A defender slides to block a cross with one arm supporting his body on the ground, and the ball strikes that arm.",no_offence
+130,An attacker is level with the second-last opponent when a teammate passes and then runs forward to collect the ball.,no_offence
+131,"A forward is behind the ball when his teammate passes, then accelerates beyond the defenders and receives it.",no_offence
+132,A forward standing close to the opponents' goal receives the ball directly from his own goalkeeper's long goal kick.,no_offence
+133,"A defender deliberately tries to clear the ball but miskicks it straight to an attacker in an advanced position, who scores.",no_offence
+134,The goalkeeper catches the ball after a teammate's attempted clearance deflects off an opponent's shin.,no_offence
+135,The goalkeeper gathers a teammate's chest pass with both hands inside the 18-yard box.,no_offence
+136,"After making a save, the goalkeeper holds the ball for seven seconds and then releases it.",no_offence
+137,A defender keeps his arm close to his side as a powerful shot from very close range strikes his elbow.,no_offence
+138,A defender falls while sliding and uses his arm to support his weight; the ball rolls against the arm resting on the ground.,no_offence
+139,"A player jumps for a header with both arms held close to his chest, and the ball brushes his upper arm.",no_offence
+140,A defender uses his shoulder to redirect a high ball away from an attacker.,no_offence
+141,"Two opponents make shoulder-to-shoulder contact while both are within playing distance of the ball, and one loses balance.",no_offence
+142,"A defender slides across the grass and touches the ball cleanly with his foot, with no contact against the opponent.",no_offence
+143,"A player heads the ball while his arms remain close to his body, and it brushes his forearm after leaving his forehead.",no_offence
+144,"A defender jumps with his arms held down beside his body, and a cross strikes his upper arm.",no_offence
+145,A striker starts his run level with the second-last opponent when the pass is played and receives the ball without a challenge.,no_offence
+146,A defender has one arm tucked against his chest when a deflected pass strikes it from less than a metre away.,no_offence
+147,A goalkeeper catches a ball that reaches him directly from an opponent's shot.,no_offence
+148,The goalkeeper releases the ball from his hands and an opponent challenges from a distance without making contact or preventing the release.,no_offence
+149,"A winger shields the ball from a defender using his body, keeping his arms close and making no pushing movement.",no_offence
+150,"An attacker receives a teammate's pass while standing level with the ball and the second-last opponent, then runs toward goal.",no_offence
+151,"Midway through the second half, with rain making the pitch slippery, a home midfielder chases a bouncing ball near the left touchline. Arriving a fraction late, he slides in from the side, misses the ball completely and takes the winger's standing leg, sending him tumbling. The visiting attack had little support, and the referee halts play immediately.",foul
+152,"As the away side builds slowly from the back, a forward pressing high jabs both hands into the back of a centre-half who is waiting to receive a short pass outside his own area. The defender is shoved forward onto the grass and loses the ball. The referee blows his whistle and points back toward the halfway line.",foul
+153,"Deep into stoppage time, a holding midfielder realises he cannot catch a quick opponent breaking through the centre circle. He reaches out, grabs a fistful of shirt and drags the runner back for several metres until the counter-attack collapses. Three teammates were already sprinting back to cover, and the referee stops the game.",foul
+154,"Near the corner flag, a full-back steps across a dribbling winger and, instead of playing the ball, kicks through the back of his calf with his studs at real speed. The winger needs treatment for several minutes while the crowd jeers, and the referee runs over after stopping play.",foul
+155,"During a goalmouth scramble inside the 18-yard box, a defender wraps his arm around an attacker's neck and wrestles him to the ground just as the ball drops between them. Other attackers were nearby and the goalkeeper was well positioned. The referee stops play and points to the spot.",foul
+156,"In a tense derby, two players chase a loose ball near the dugouts. One of them launches himself off the ground, leads with his elbow and smashes it into the side of his opponent's head while making no real attempt to win the ball. The injured player stays down, and the referee races over after stopping the match.",foul
+157,"Ten minutes after half-time, a striker receives the ball with his back to goal in midfield. The centre-back behind him charges straight through him before the ball arrives, knocking him flat with no chance of playing it. The move was going nowhere dangerous, and the referee gives the restart to the attacking side.",foul
+158,"A long ball is played over the top and an attacker races clear in the opponents' half, with only the goalkeeper between him and goal. The last covering defender, unable to keep pace, sticks out a leg and trips him from behind about thirty metres from goal, making no attempt to play the ball. The referee stops play immediately.",foul
+159,"Just after a throw-in is taken on the right flank, a midfielder controls the ball on his chest, and his marker immediately pushes him hard in the back with both hands, sending him stumbling over the touchline. There was no attempt to reach the ball, and the referee stops play straight away.",foul
+160,"On a counter-attack through the centre circle, a quick forward knocks the ball past a defender, who lunges in from the side with both feet. He makes no contact with the ball but sweeps the forward's legs from under him with considerable force. Supporting defenders were covering, and the referee halts the game.",foul
+161,"With the score level in the final minute, a curling shot heads toward the top corner. A midfielder standing on the goal line beside the far post leaps and swats the ball away with an open hand, deliberately keeping it out. The goalkeeper had been beaten, and the referee halts play at once.",handball
+162,"On a quiet passage of play in midfield, a defender chasing a bouncing ball realises it will go over his head, so he raises his hand and pats it down to his feet before passing it sideways. No opponent was close, but the referee spots the touch and stops play.",handball
+163,"A long diagonal ball drops toward a forward on the edge of the area. It strikes his upper arm, which is away from his body at shoulder height, and falls perfectly for him to volley it into the net a second later. The visiting players surround the referee, who does not allow the goal.",handball
+164,"A winger cuts inside and fires a low shot from twenty metres. A defender inside his own box spreads his body and flings his arm out sideways toward the ball, deflecting it wide with his wrist. The movement was clearly toward the ball, and the referee stops the game.",handball
+165,"In midfield, a player who has fallen after a challenge grabs the ball with both hands while lying on the turf to stop the opponents from restarting their attack quickly. Several opponents were nearby, and the referee blows his whistle immediately.",handball
+166,"A midfielder tries to control a ball dropping from a clearance, but it bounces off his thigh and he deliberately guides it forward with his palm into his own path before running on. The touch is clear to everyone in the stand, and the referee halts the game near the centre circle.",handball
+167,"A cross from the right is heading toward an unmarked attacker at the far post. A defender, jumping with his arm raised high above his head, gets his hand to the ball and diverts it away. He was not using the arm for balance, and the incident happens inside his own 18-yard box.",handball
+168,"In the closing seconds of the first half, an attacker chests the ball down inside the area, but it rolls onto his forearm, which he then uses to push the ball past the goalkeeper and into the net. The referee, standing close by, sees the touch with the arm and does not allow the goal.",handball
+169,"A defender lying on the ground after a block inside his own 18-yard box sees the ball loose beside him and deliberately grabs it with his hand to stop an attacker from reaching it. Nobody else was close, and the referee halts play immediately.",handball
+170,"From a throw-in near the halfway line, a forward leaps for a header but misjudges the flight, so he flicks the ball on with his outstretched hand toward a running teammate. The assistant referee raises his flag at once, and play is stopped.",handball
+171,"A midfielder chips the ball over the defence from the centre circle. At that moment a striker is already standing three metres behind the last outfield defender and well past the ball, inside the opponents' half. He controls it on his chest, rounds the goalkeeper and scores, but the assistant raises his flag.",offside
+172,"On a quick counter, a left-back sends a low pass down the touchline. The winger receiving it had drifted two strides beyond the second-last opponent and was nearer the goal line than the ball when it was played, deep in the opponents' half. He collects it near the corner flag and the flag goes up.",offside
+173,"A midfielder plays a long ball toward the far post. An attacker who was beyond the second-last defender at the moment of the pass sprints toward it and barges into the full-back trying to clear it, stopping him from playing the ball. The clearance is ruined and the referee stops play after the assistant signals.",offside
+174,"A striker standing near the middle of the box, ahead of both the ball and the last outfield defender, is passed the ball by a teammate from the right wing. He takes one touch and lays it back to a midfielder, who scores from twenty-five metres. The goal is ruled out after the assistant referee signals.",offside
+175,"A centre-forward loiters behind the defensive line after an attack has broken down. When his team wins the ball back in midfield, a teammate immediately plays it forward to him while he is still two metres beyond the last defender, inside the opponents' half. He runs clear and the whistle goes after the flag is raised.",offside
+176,"After a short corner routine, the ball is played back to the edge of the box and then chipped toward the far post. When the chip is played, an attacker is standing nearer to the goal line than the ball and the second-last defender, and he heads it into the net. The assistant raises his flag.",offside
+177,"Following a save, the goalkeeper punts the ball upfield from his hands. A striker who had stayed in the opponents' half, a few metres beyond the last outfield defender, controls the long punt and shoots. The assistant referee signals immediately, and the referee stops play.",offside
+178,"A forward who was beyond the second-last opponent when his teammate crossed from the left does not touch the ball, but jumps for it right in front of the goalkeeper, clearly trying to play it. The keeper hesitates and the ball drops into the net. The goal is ruled out.",offside
+179,"On the edge of the box, a striker nearer to the goal line than the ball and every outfield defender receives a backheel pass from a teammate. He spins and blasts the ball over the bar. The assistant referee had his flag up the moment the backheel was played.",offside
+180,"A header from a teammate is flicked on toward goal. At the moment of the flick-on, a forward in the opponents' half is a metre beyond the last defender and ahead of the ball; he races onto it and shoots wide. The assistant referee had already raised his flag.",offside
+181,"Racing down the left wing, a midfielder sees a defender stretching toward him and leaps into the air before any contact, landing on his back and rolling over twice. From the stand it is clear the defender's foot was half a metre away. He then waves his arms at the referee asking for a decision.",simulation
+182,"During a corner, two players jostle lightly in front of the goalkeeper. One attacker suddenly falls backward clutching his chest, although the defender's arms were down by his side and nothing touched him. He stays on the ground appealing loudly to the officials, and the referee stops play.",simulation
+183,"Near the halfway line, a player who has just lost possession grabs his knee and screams as if he had been kicked, even though his opponent won the ball cleanly without touching his leg. Once the referee stops play, he jumps up and sprints away without any sign of pain.",simulation
+184,"On the edge of the area, a striker tries to go around the last defender, who pulls out of the challenge completely. With no contact at all, the striker throws his legs up and lands heavily, then looks straight at the assistant referee. The referee stops play.",simulation
+185,"After an aerial challenge in midfield in which both players jumped cleanly, one of them lands, waits a second and then holds his ankle as if he had been stamped on, although the opponent landed a metre away. The referee, who had a clear view, stops play to deal with him.",simulation
+186,"In the dying minutes, a winger protecting a one-goal lead lets a defender brush past him and then flops to the ground holding his shin, trying to win a decision and waste time. The defender had touched only the ball. The referee stops play and calls the winger over.",simulation
+187,A forward sprinting toward goal at an angle deliberately clips his own trailing foot against his ankle to make it look like a trip and goes sprawling inside the box. The nearest defender was still a stride away and had not stretched toward him. The referee halts play after watching the whole movement.,simulation
+188,"As a goal kick is taken, two players compete for position near the halfway line. One of them is barely touched on the arm, yet he collapses dramatically, rolling several times and pointing at his face. The referee had a perfect view and stops play.",simulation
+189,"A substitute who has just come on falls as an opponent jogs past him near the technical area, holding his ribs and calling for the medical staff. Nobody had touched him, and the fourth official confirms it to the referee, who stops play.",simulation
+190,"Defending a corner, a centre-back is gently tapped on the shoulder by an attacker, then throws his head back and drops to the ground as though struck hard, hoping to have the attacker punished. The referee, standing a few metres away, saw only the light touch and stops play to deal with the defender.",simulation
+191,"After catching a high cross in his six-yard area, the goalkeeper bounces the ball, wanders toward the edge of his box and keeps hold of it for well over eight seconds while waving his defenders forward. The referee had raised a hand to count down the last seconds, and he stops play when the keeper still has the ball.",goalkeeper_offence
+192,"The goalkeeper gathers a weak shot, rolls the ball out to the edge of his area as if to start an attack, then changes his mind and picks it up again with his hands before any other player has touched it. An opponent was waiting nearby, and the referee stops play.",goalkeeper_offence
+193,"Late in the match, the goalkeeper catches a cross, lies on the ball and stays down with it beneath his body for a long time, getting up only after the referee has counted down eight seconds with his raised hand. The referee then stops play.",goalkeeper_offence
+194,"Having come up for a last-minute corner, the goalkeeper is caught near the centre circle when the ball is cleared, and he catches it in his hands to stop the counter-attack. Two of his defenders were still back covering the goal, and the referee stops play.",goalkeeper_offence
+195,"The goalkeeper releases the ball by throwing it to the ground in front of him, then, seeing no opponent nearby, picks it up again with both hands before anyone else touches it, wasting time near his six-yard box. The referee stops play.",goalkeeper_offence
+196,"Facing his own goal under pressure, a defender intentionally lifts the ball with his foot and heads it back to his goalkeeper, who catches it inside the area. It is a deliberate trick to get around the restriction on goalkeepers, and the referee stops play.",goalkeeper_offence
+197,"With his team defending a narrow lead, the goalkeeper catches a long-range shot and holds it against his chest, walking slowly across the box with his back to play. The referee raises his hand and counts, and after more than eight seconds the keeper still has not released the ball.",goalkeeper_offence
+198,"Standing just beyond the edge of his 18-yard box, the goalkeeper catches a deflected cross with both hands, his feet and the ball clearly outside the box. No attacker was nearby and nothing dangerous was happening, but the assistant referee signals immediately.",goalkeeper_offence
+199,"After making a save, the goalkeeper places the ball on the ground and dribbles to the edge of his area, then picks it up again with his hands while the opposing striker closes in. No other player had touched the ball, and the referee stops play.",goalkeeper_offence
+200,"Chasing a loose ball that has run beyond the edge of his area, the goalkeeper slides and scoops it up with both hands about two metres outside the box. The opposing forward was still far away and a defender was covering, and the referee stops play.",goalkeeper_offence
+201,"Near the halfway line, a centre-back slides in from the side on a dribbling striker and cleanly pokes the ball away with the tip of his boot. The striker hurdles the sliding defender and lands without any contact, and there was nothing reckless in the challenge. Play continues as the defender's team counters.",no_offence
+202,"A forward times his run perfectly: when his teammate threads a pass through the defence from midfield, he is exactly level with the second-last defender. He collects the ball, goes around the goalkeeper and scores, while the assistant referee keeps his flag down.",no_offence
+203,"Receiving the ball directly from his own goalkeeper's long goal kick, a striker standing beyond every outfield defender near the opponents' area controls it and shoots. The assistant referee does not react, and play continues.",no_offence
+204,"Defending a cross, a full-back jumps with both arms tucked tightly against his ribs. The ball glances off his own head and then drops onto his arm, which was close to his body, before going out for a corner. The referee lets play continue.",no_offence
+205,"Inside his own area, the goalkeeper catches a loose ball that came off an opponent's mishit cross, holds it for about five seconds and then rolls it out to a full-back. Nobody on the pitch protests and play goes on.",no_offence
+206,"In midfield, two players go up for a high ball. Both use their arms naturally for balance and their shoulders meet in the air; one lands awkwardly and falls. Neither player made a careless or reckless movement, and the referee waves play on.",no_offence
+207,"An attacker who is beyond the defensive line receives the ball after a defender deliberately tries to pass it back toward his own goalkeeper but misplays it. The attacker runs on and scores, and the referee awards the goal.",no_offence
+208,"Two players chase a long ball and their legs tangle accidentally as they run side by side; one falls, but neither kicked or tripped the other and both were only trying to reach the ball. The referee allows play to continue.",no_offence
+209,"A shot from the edge of the area hits one of the shooter's own teammates and rebounds to an attacker who was level with the last defender at the moment of the shot. He taps it in, the assistant keeps his flag down and the goal stands.",no_offence
+210,"After making a save, the goalkeeper bounces the ball twice, waits for his team to push up and releases it after about six seconds with a long kick downfield. The opposing coach complains about time-wasting, but the referee lets play continue.",no_offence

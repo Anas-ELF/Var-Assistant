@@ -1,0 +1,3 @@
+# Web interface (optional): only needed for app.py
+-r requirements.txt
+gradio==6.32.0

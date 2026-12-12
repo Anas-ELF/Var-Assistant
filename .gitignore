@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# IFAB copyrighted material: download it yourself (see README)
+*.pdf
+data/laws_pages.json
+data/corpus_chunks.json
+data/chunk_emb.npy
+
+# Generated files
+models/
+results/cache/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
